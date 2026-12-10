@@ -12,9 +12,6 @@ The game combines classic escape room mechanics with the immersive experience of
 - Multiple rooms to explore
 - Horror atmosphere and scripted jump scares
 
-## Gameplay Demo
-
-https://github.com/user-attachments/assets/YOUR-VIDEO-ID
 
 ## About
 
